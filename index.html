@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Neon Rush Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="game-wrapper">
+  <canvas id="gameCanvas" width="900" height="506"></canvas>
+  <div id="hud">
+    <div>SCORE: <span id="score">0</span> | BEST: <span id="highScore">0</span></div>
+    <div id="mode-badge">MODE: RUNNING</div>
+  </div>
+  <div id="overlay">
+    <h1>NEON RUSH RUNNER</h1>
+    <p>Jump over barriers, slide under drones, and grab glowing mode orbs to transform!</p>
+    <div class="legend">
+      <span style="color:#00f3ff;">🏃 RUN: Jump & Slide</span>
+      <span style="color:#00ff88;">🛹 SKATE: Speed + Double Jump</span>
+      <span style="color:#ffea00;">🚀 FLY: Hold Up to Hover</span>
+      <span style="color:#ff007f;">🏍️ BIKE / 🏎️ CAR: Smash Obstacles!</span>
+    </div>
+    <p style="font-size:0.85rem; color:#90a4ae;">
+      Desktop: <b>Up / W / Space</b> to Jump/Fly &bull; <b>Down / S</b> to Slide<br>
+      Mobile: <b>Tap / Hold</b> to Jump/Fly &bull; <b>Swipe Down</b> to Slide
+    </p>
+    <button id="startBtn">START RUN</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
